@@ -8,7 +8,7 @@
 </head>
 <body>
   <nav>
-    <strong>RGUKT Campus Canteen</strong>
+    <strong>BILL KATTU FOOD PATTU</strong>
     <div>
       <a href="#home">Home</a><a href="#scope">Scope</a><a href="#functions">Functions</a>
       <a href="#events">Events</a><a href="#triggers">Triggers</a><a href="#popups">Popups</a>
@@ -17,12 +17,23 @@
   </nav>
 
   <header id="home">
-    <h1>RGUKT Campus Canteen</h1>
-    <p>Welcome! Hot food between classes, at student prices.</p>
-    <p>Pick your dishes, check your bill and place your order.</p>
-    <a class="btn" href="#menu">Explore Menu</a>
-  </header>
 
+    <!-- Particles background -->
+    <div id="particles-js"></div>
+
+    <div class="hero-content">
+        <h1>BILL KATTU FOOD PATTU</h1>
+
+        <!-- Typewriter animation -->
+        <h2 id="typed-text"></h2>
+
+        <p>Welcome! Hot food between classes, at student prices.</p>
+        <p>Pick your dishes, check your bill and place your order.</p>
+
+        <a class="btn" href="#menu">Explore Menu</a>
+    </div>
+
+</header>
   <section id="scope">
     <h2>Variables and scope</h2>
     <p><b>var</b> is function scoped, <b>let</b> is block scoped and can change, <b>const</b> is block scoped and cannot be reassigned.</p>
@@ -94,6 +105,17 @@
   </section>
 
   <div id="toast" role="status"></div>
-  <script src="script.js"></script> <!-- connects JavaScript -->
+ <!-- Library 1: Typewriter.js -->
+<script src="https://unpkg.com/typewriter-effect@latest/dist/core.js"></script>
+
+<!-- Library 2: Particles.js -->
+<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+
+<!-- Library 3: Vanilla Tilt.js -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"></script>
+
+<!-- Your existing JavaScript -->
+<script src="script.js"></script> <!-- connects JavaScript -->
+
 </body>
 </html>
